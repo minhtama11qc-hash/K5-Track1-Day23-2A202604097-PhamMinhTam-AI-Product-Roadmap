@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Phạm Minh Tâm
+- Mã học viên: 2A202604097
+- Lớp: H201
+- Nhóm: làm một mình
+- Thành viên nhóm: Phạm Minh Tâm
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: Trợ lý AI đọc tin nhắn Zalo đặt vé của khách Nhà xe Đồng Hành (tên giả, từ lab ngày 21), trích thông tin chuyến và soạn câu trả lời ngắn, để nhân viên tổng đài gọi xác nhận vé nhanh và đúng hơn; AI không tự đặt vé.
 
 | Nhiệm vụ | File |
 |---|---|

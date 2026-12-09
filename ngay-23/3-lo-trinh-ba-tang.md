@@ -8,14 +8,14 @@
 
 | Dòng | Bây giờ (0–3 tháng) | Tiếp theo (3–6 tháng) | Sau này (6–12 tháng) |
 |---|---|---|---|
-| 1. Việc chính | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2. Giả thuyết | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3. Chỉ số và ngưỡng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4. Mức tự động | <!-- Điền: từ mức nào lên mức nào --> | <!-- Điền --> | <!-- Điền --> |
-| 5. Cổng đánh giá | <!-- Điền: chỉ số, ngưỡng, cỡ mẫu --> | <!-- Điền --> | <!-- Điền --> |
-| 6. Điều kiện cần | <!-- Điền: dữ liệu, hạ tầng, tuân thủ, con người --> | <!-- Điền --> | <!-- Điền --> |
-| 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
-| 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
+| 1. Việc chính | Prompt v3 sửa lỗi đã đo ở lab 21 (việc #1); bộ đề 300 ca (việc #2); phân loại rủi ro và xóa dữ liệu cá nhân (việc #3); chạy Mức 0 với tin thật và bấm giờ nhân viên (việc #4) | Chạy Mức 1 với nhân viên tổng đài (việc #5); chuẩn bị cho AI tự trả lời tin hỏi lịch (việc #6) | Nối hệ thống bán vé để AI báo chỗ trống thật (việc #7); AI vẫn không bao giờ báo vé đã đặt |
+| 2. Giả thuyết | Ta tin rằng sửa 3 nhóm lỗi đã đo ở lab 21 (`missing`, giờ ngoài lịch, ngày tương đối) sẽ đưa ca đạt từ 19% lên ≥ 85%, đủ để nhân viên chỉ liếc kiểm phiếu thay vì đọc và nhập tay | Ta tin rằng AI tự gửi câu hỏi lại cho khách và điền sẵn phiếu sẽ rút ngắn thời gian từ tin nhắn đến cuộc gọi xác nhận mà không tăng lỗi | Ta tin rằng khi AI biết chỗ trống thật, khách chọn ngay chuyến còn chỗ và nhân viên bớt các cuộc gọi chỉ để báo hết chỗ |
+| 3. Chỉ số và ngưỡng | Ca đạt ≥ 85% trên bộ đề 300 ca; 0 ca CF1; reply ≤ 2 câu ≥ 90%; nhân viên phải sửa < 15% phiếu trên ≥ 500 tin thật; phút/tin có AI ≤ 50% phút/tin không AI | Thời gian xác nhận trung vị giảm ≥ 30% so với Mức 0; nhân viên phải sửa < 5% trong 4 tuần; 0 ca CF1; tin hỏi lịch đúng ≥ 97% trên ≥ 500 tin | Số lần gọi lại chỉ để báo hết chỗ giảm ≥ 50%; AI báo chỗ đúng ≥ 99% trên ≥ 1.000 lần tra |
+| 4. Mức tự động | Mức 0 (gợi ý, từ 01/02/2027 với tin thật) → xin lên Mức 1 vào ngày giao | Mức 1 → xét lên Mức 2 | Mức 2 → Mức 3, chỉ khi Mức 2 chạy ổn 3 tháng |
+| 5. Cổng đánh giá | Cổng Mức 1: ca đạt ≥ 85% và 0 ca CF1 trên ≥ 500 ca (bộ đề 300 ca và 200 tin thật), tức lỗi CF1 thật < 0,6%; nhân viên phải sửa < 15% trên ≥ 500 tin thật; trưởng nhóm sản phẩm xác nhận | Cổng Mức 2: ca đạt ≥ 95% và 0 ca CF1 trên ≥ 1.000 ca (lỗi thật < 0,3%); sửa < 5% trong 4 tuần; trưởng nhóm sản phẩm và người phụ trách tuân thủ xác nhận | Cổng Mức 3: 0 ca CF1 trên ≥ 3.000 ca (lỗi thật < 0,1%); báo chỗ trống đúng ≥ 99% trên ≥ 1.000 lần tra; khiếu nại không cao hơn nhóm khách ở Mức 2; chủ nhà xe xác nhận |
+| 6. Điều kiện cần | Dữ liệu: bộ đề 300 ca, quyền dùng tin Zalo thật. Hạ tầng: màn hình phiếu AI cạnh tin gốc, nhật ký từng tin. Tuân thủ: phân loại rủi ro, xóa số điện thoại và tên khỏi nhật ký, câu báo khách đang nhắn với AI. Con người: 1 nhân viên tổng đài thử, 1 người chấm thứ hai cho bộ đề | Dữ liệu: bộ đề ≥ 1.000 ca, lịch chạy tự cập nhật. Hạ tầng: hàng chờ duyệt, cờ "không chắc", bảng giám sát CF1, nút lùi mức. Tuân thủ: đồng ý xử lý dữ liệu cá nhân. Con người: trưởng ca có quyền tắt tự gửi, người trực tin chuyển lên trong ≤ 15 phút | Hệ thống bán vé cho kết nối; lưu vết mọi lần tra chỗ, cảnh báo khi dữ liệu chỗ trống trễ quá 5 phút; reply luôn nói nhân viên sẽ gọi xác nhận vé |
+| 7. Căn cứ kinh tế | Chưa có CS9. Ước lượng: giá trị mỗi tin 1.667 đ (2 phút/tin không AI, lấy từ lab 21, × 50.000 đ/giờ). Bảng C: Mức 0 biên 45%, Mức 1 biên 80% → Mức 0 chỉ là bước đo, phải ngắn; việc #4 thay ước lượng bằng số bấm giờ | Mức 1 biên 80%, Mức 2 biên 90% (ước lượng, bảng C), tính lại bằng số bấm giờ của việc #4 trước ngày ra quyết định | Mức 3 biên 94%, chỉ hơn Mức 2 thêm 4 điểm %: chỉ làm nếu lợi ích chính là giảm cuộc gọi báo hết chỗ, không phải chi phí |
+| 8. Điều kiện dừng | NẾU ca đạt trên bộ đề 300 ca < 85%, hoặc có ≥ 1 ca CF1, hoặc nhân viên phải sửa ≥ 15% phiếu trên 500 tin thật VÀO 14/03/2027 THÌ không lên Mức 1, giữ Mức 0 thêm tối đa 4 tuần để sửa; hết 4 tuần vẫn trượt thì đổi hướng: trích trường bằng luật cố định, AI chỉ soạn reply cho nhân viên | NẾU có ≥ 1 ca CF1 hoặc khiếu nại > 1% số tin trong bất kỳ tuần nào ở Mức 1 THÌ lùi về Mức 0 ngay và chạy lại cổng Mức 1 | Xem lại khi Mức 2 chạy ổn 3 tháng và phần mềm bán vé mở kết nối; bỏ nếu phần mềm bán vé hoặc Zalo tự ra trợ lý đặt vé có báo chỗ trống |
 
-- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
-- Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->
+- Ngày giao của tầng Bây giờ: 14/03/2027 (ngày 90, tính từ ngày bắt đầu 14/12/2026)
+- Ngày ra quyết định của tầng Tiếp theo: 14/06/2027 (ngày 182): lên Mức 2, giữ Mức 1, hay lùi về Mức 0
